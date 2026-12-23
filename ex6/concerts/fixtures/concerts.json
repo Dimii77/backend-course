@@ -1,0 +1,21 @@
+[
+  {"model": "concerts.venue", "pk": 1, "fields": {"name": "მზიური ჰოლი", "city": "თბილისი", "capacity": 1200}},
+  {"model": "concerts.venue", "pk": 2, "fields": {"name": "ზღვის არენა", "city": "ბათუმი", "capacity": 8000}},
+  {"model": "concerts.venue", "pk": 3, "fields": {"name": "ნოტა ჯაზ კლუბი", "city": "ქუთაისი", "capacity": 150}},
+  {"model": "concerts.venue", "pk": 4, "fields": {"name": "ძველი ქალაქის სცენა", "city": "თბილისი", "capacity": 400}},
+
+  {"model": "concerts.artist", "pk": 1, "fields": {"name": "ლურჯი ფრინველები", "genre": "rock"}},
+  {"model": "concerts.artist", "pk": 2, "fields": {"name": "ნინო და ჯაზ ტრიო", "genre": "jazz"}},
+  {"model": "concerts.artist", "pk": 3, "fields": {"name": "ქარის ბავშვები", "genre": "pop"}},
+  {"model": "concerts.artist", "pk": 4, "fields": {"name": "ზურა ბასი", "genre": "electronic"}},
+  {"model": "concerts.artist", "pk": 5, "fields": {"name": "მთის ექო", "genre": "folk"}},
+
+  {"model": "concerts.concert", "pk": 1, "fields": {"title": "როკის ღამე", "slug": "rock-night", "venue": 2, "artists": [1, 3], "date": "2026-07-15", "ticket_price": 60, "tickets_sold": 8000}},
+  {"model": "concerts.concert", "pk": 2, "fields": {"title": "ჯაზი შუაღამისას", "slug": "jazz-midnight", "venue": 3, "artists": [2], "date": "2026-03-10", "ticket_price": 35, "tickets_sold": 150}},
+  {"model": "concerts.concert", "pk": 3, "fields": {"title": "ახალი წლის კონცერტი", "slug": "new-year", "venue": 1, "artists": [3, 5], "date": "2026-12-31", "ticket_price": 80, "tickets_sold": 950}},
+  {"model": "concerts.concert", "pk": 4, "fields": {"title": "ფოლკ საღამო", "slug": "folk-evening", "venue": 4, "artists": [5], "date": "2026-05-20", "ticket_price": 20, "tickets_sold": 180}},
+  {"model": "concerts.concert", "pk": 5, "fields": {"title": "ელექტრო ზაფხული", "slug": "electro-summer", "venue": 2, "artists": [4, 3], "date": "2026-08-01", "ticket_price": 45, "tickets_sold": 5200}},
+  {"model": "concerts.concert", "pk": 6, "fields": {"title": "ჯაზ სტანდარტები", "slug": "jazz-standards", "venue": 1, "artists": [2, 4], "date": "2026-11-14", "ticket_price": 40, "tickets_sold": 1200}},
+  {"model": "concerts.concert", "pk": 7, "fields": {"title": "აკუსტიკური საღამო", "slug": "acoustic", "venue": 4, "artists": [1, 5], "date": "2027-02-14", "ticket_price": 25, "tickets_sold": 60}},
+  {"model": "concerts.concert", "pk": 8, "fields": {"title": "სტუდენტური საღამო", "slug": "student-night", "venue": 3, "artists": [1, 2], "date": "2027-01-20", "ticket_price": 15, "tickets_sold": 40}}
+]
